@@ -156,4 +156,4 @@ void TambahRiwayat(float &saldo, Riwayat *&riwayat, int &banyakRiwayat, bool isP
     }
     cout << endl;
 }
-```
+
